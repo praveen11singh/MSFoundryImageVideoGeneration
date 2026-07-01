@@ -1,0 +1,5 @@
+streamlit
+requests
+azure-identity
+azure-ai-projects
+python-dotenv
